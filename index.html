@@ -4,12 +4,12 @@
 <head>
 
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MRXPGJWL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f4f7ec" />
@@ -20,7 +20,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Green Chemicals" />
   <meta property="og:title" content="Green Chemicals — Chemistry, in motion" />
-  <meta property="og:description" content="Industrial chemicals and specialty materials, supplied with clarity and care." />
+  <meta property="og:description"
+    content="Industrial chemicals and specialty materials, supplied with clarity and care." />
   <meta name="twitter:card" content="summary" />
   <title>Green Chemicals — Chemistry, in motion</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,7 +30,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=mobile-fixes-20261024" />
-  <script src="products.js?v=product-photos-20261021" defer></script>
+  <script src="products.js?v=boron-nitride-20261207" defer></script>
   <script src="script.js?v=mobile-fixes-20261024" defer></script>
 
   <style>
@@ -46,6 +47,7 @@
       padding: 16px;
       font-family: Arial, sans-serif;
     }
+
     .gc-modal-overlay.active {
       display: flex;
     }
@@ -73,11 +75,13 @@
       align-items: center;
       justify-content: space-between;
     }
+
     .gc-modal-header h2 {
       margin: 0;
       font-size: 18px;
       color: #2b4d1c;
     }
+
     .gc-close-btn {
       background: none;
       border: none;
@@ -87,6 +91,7 @@
       cursor: pointer;
       padding: 0 4px;
     }
+
     .gc-close-btn:hover {
       color: #7ac143;
     }
@@ -99,19 +104,23 @@
       font-size: 14px;
       line-height: 1.6;
     }
+
     .gc-modal-body h3 {
       color: #2b4d1c;
       font-size: 15px;
       margin-top: 18px;
       margin-bottom: 6px;
     }
+
     .gc-modal-body p {
       margin: 0 0 10px;
     }
+
     .gc-modal-body ul {
       margin: 0 0 12px;
       padding-left: 20px;
     }
+
     .gc-modal-body li {
       margin-bottom: 6px;
     }
@@ -123,6 +132,7 @@
       border-top: 1px solid #e5efe0;
       text-align: right;
     }
+
     .gc-action-close {
       background: #2b4d1c;
       color: #ffffff;
@@ -133,6 +143,7 @@
       font-weight: 600;
       cursor: pointer;
     }
+
     .gc-action-close:hover {
       background: #7ac143;
     }
@@ -184,6 +195,7 @@
         opacity: 0;
         transform: scale(0.95) translateY(10px);
       }
+
       to {
         opacity: 1;
         transform: scale(1) translateY(0);
@@ -446,31 +458,37 @@
       .gc-fa-header {
         padding: 12px 16px;
       }
+
       .gc-fa-logo-img {
         height: 28px;
       }
+
       .gc-fa-body {
         padding: 16px;
       }
+
       .gc-fa-title {
         font-size: 16.5px;
       }
+
       .gc-fa-contact-grid {
         grid-template-columns: 1fr;
       }
+
       .gc-fa-footer {
         padding: 12px 16px;
         flex-direction: column;
         align-items: stretch;
         text-align: center;
       }
+
       .gc-fa-proceed-btn {
         width: 100%;
         margin-left: 0;
       }
     }
   </style>
-  
+
 </head>
 
 <body>
@@ -482,20 +500,12 @@
       <!-- Top Header with Attached Green Chemicals Logo -->
       <div class="gc-fa-header">
         <div class="gc-fa-logo-wrap">
-          <img
-            src="assets/green-chemicals-logo.png"
+          <img src="assets/green-chemicals-logo.png"
             onerror="this.onerror=null; this.src='ChatGPT Image Sep 25, 2026, 05_08_51 PM_2.png';"
-            alt="Green Chemicals Logo"
-            class="gc-fa-logo-img"
-          />
+            alt="Green Chemicals Logo" class="gc-fa-logo-img" />
         </div>
-        <button
-          type="button"
-          class="gc-fa-close-btn"
-          id="gcFaCloseIcon"
-          aria-label="Close Public Alert Notice"
-          title="Close Alert"
-        >
+        <button type="button" class="gc-fa-close-btn" id="gcFaCloseIcon" aria-label="Close Public Alert Notice"
+          title="Close Alert">
           &times;
         </button>
       </div>
@@ -511,7 +521,9 @@
             Beware of Fake Emails, Phone Numbers &amp; Unauthorized Impersonators
           </h2>
           <p>
-            It has come to our attention that certain fraudulent individuals and entities are illegally using the name <strong>"Green Chemicals"</strong> and creating fake email IDs and phone numbers to intercept customer product enquiries and collect unauthorized payments.
+            It has come to our attention that certain fraudulent individuals and entities are illegally using the name
+            <strong>"Green Chemicals"</strong> and creating fake email IDs and phone numbers to intercept customer
+            product enquiries and collect unauthorized payments.
           </p>
         </div>
 
@@ -556,10 +568,17 @@
         <div class="gc-fa-disclaimer-box">
           <h4><span>&#128737;</span> No Other Branches, Agents, or Representatives</h4>
           <p>
-            <strong>Green Chemicals</strong> operates strictly from our Pune offices and warehouse listed above. <strong>We do NOT have any other branch, franchise, dealer, or third-party agent/person representing Green Chemicals anywhere else</strong> other than the official contact details published on <strong>greenchemicals.in</strong>.
+            <strong>Green Chemicals</strong> operates strictly from our Pune offices and warehouse listed above.
+            <strong>We do NOT have any other branch, franchise, dealer, or third-party agent/person representing Green
+              Chemicals anywhere else</strong> other than the official contact details published on
+            <strong>greenchemicals.in</strong>.
           </p>
           <p>
-            <strong>Limitation of Responsibility:</strong> Any communication, quotation, order, or financial transaction conducted through unverified phone numbers, fake email IDs, or unauthorized persons outside the contacts listed on this website is strictly at the buyer's own risk. <strong>Green Chemicals shall not be held responsible or liable</strong> for any loss, fraud, or dispute arising from dealings outside our official channels.
+            <strong>Limitation of Responsibility:</strong> Any communication, quotation, order, or financial transaction
+            conducted through unverified phone numbers, fake email IDs, or unauthorized persons outside the contacts
+            listed on this website is strictly at the buyer's own risk. <strong>Green Chemicals shall not be held
+              responsible or liable</strong> for any loss, fraud, or dispute arising from dealings outside our official
+            channels.
           </p>
         </div>
 
@@ -567,9 +586,12 @@
         <div class="gc-fa-checklist">
           <div class="gc-fa-checklist-title">3-Step Safety Check Before Placing an Order or Making Payment</div>
           <ul>
-            <li><strong>Verify the Sender:</strong> Cross-check the phone number and email ID against the official contacts above.</li>
-            <li><strong>Call to Confirm:</strong> Speak directly with our official numbers (<strong>+91 98817 29731</strong> / <strong>+91 99600 48820</strong>) before transferring any funds.</li>
-            <li><strong>Check Bank Account Name:</strong> Ensure payments are made strictly to the official <strong>Green Chemicals</strong> bank account confirmed via our verified phone line.</li>
+            <li><strong>Verify the Sender:</strong> Cross-check the phone number and email ID against the official
+              contacts above.</li>
+            <li><strong>Call to Confirm:</strong> Speak directly with our official numbers (<strong>+91 98817
+                29731</strong> / <strong>+91 99600 48820</strong>) before transferring any funds.</li>
+            <li><strong>Check Bank Account Name:</strong> Ensure payments are made strictly to the official
+              <strong>Green Chemicals</strong> bank account confirmed via our verified phone line.</li>
           </ul>
         </div>
       </div>
@@ -631,7 +653,7 @@
 
     <section class="trust-strip" id="promise">
       <div class="trust-label">YOUR SUPPLY PARTNER<br><span>THROUGH EVERY REACTION</span></div>
-      <div class="trust-stat"><strong>15</strong><small>PRODUCTS TO EXPLORE</small></div>
+      <div class="trust-stat"><strong>18</strong><small>PRODUCTS TO EXPLORE</small></div>
       <div class="trust-stat"><strong>2011</strong><small>BUILT ON EXPERIENCE</small></div>
       <div class="trust-stat"><strong>PUNE</strong><small>KASARWADI &amp; BHOSARI</small></div>
       <div class="trust-note">Good supply is<br><span>good chemistry.</span></div>
@@ -643,24 +665,34 @@
           <p class="eyebrow"><span>01</span> THE CATALOGUE</p>
           <h2>Find your<br><em>element.</em></h2>
         </div>
-        <p class="section-aside">From everyday industrial essentials to highly specialised materials, the Green Chemicals catalogue brings together the chemistry your process depends on. Explore a carefully sourced range of industrial chemicals, each presented with clear specifications, practical application details, and the procurement information you need to make confident decisions.
-      </br></br> Whether you are sourcing standard raw materials, searching for a technical grade, or looking for a reliable alternative for an existing formulation, our catalogue is built to help you identify the right product quickly. From polymerisation catalysts, blowing agents, and antioxidants to lubricant additives, glycerine, and other process-critical chemicals, every listing is designed to support informed selection and dependable supply.
+        <p class="section-aside">From everyday industrial essentials to highly specialised materials, the Green
+          Chemicals catalogue brings together the chemistry your process depends on. Explore a carefully sourced range
+          of industrial chemicals, each presented with clear specifications, practical application details, and the
+          procurement information you need to make confident decisions.
+          </br></br> Whether you are sourcing standard raw materials, searching for a technical grade, or looking for a
+          reliable alternative for an existing formulation, our catalogue is built to help you identify the right
+          product quickly. From polymerisation catalysts, blowing agents, and antioxidants to lubricant additives,
+          glycerine, and other process-critical chemicals, every listing is designed to support informed selection and
+          dependable supply.
         </p>
-        
+
       </div>
       <div class="catalogue-tools reveal"><label class="search-box glass"><span>⌕</span><input id="product-search"
-            type="search" placeholder="Search a chemical or category…" aria-label="Search products" autocomplete="off"><kbd>/</kbd></label>
+            type="search" placeholder="Search a chemical or category…" aria-label="Search products"
+            autocomplete="off"><kbd>/</kbd></label>
         <div class="filter-chips" role="group" aria-label="Filter products"><button class="chip active"
-            data-filter="all" aria-pressed="true">All <span>15</span></button><button class="chip"
-            data-filter="Solvents" aria-pressed="false">Solvents</button><button class="chip" data-filter="Glycols" aria-pressed="false">Glycols</button><button
-            class="chip" data-filter="Acids" aria-pressed="false">Acids</button><button class="chip"
-            data-filter="Specialty Chemicals" aria-pressed="false">Specialty</button><button class="chip"
-            data-filter="Industrial Chemicals" aria-pressed="false">Industrial</button><button class="chip"
-            data-filter="Cleaning Chemicals" aria-pressed="false">Cleaning</button></div>
+            data-filter="all" aria-pressed="true">All <span>18</span></button><button class="chip"
+            data-filter="Solvents" aria-pressed="false">Solvents</button><button class="chip" data-filter="Glycols"
+            aria-pressed="false">Glycols</button><button class="chip" data-filter="Acids"
+            aria-pressed="false">Acids</button><button class="chip" data-filter="Specialty Chemicals"
+            aria-pressed="false">Specialty</button><button class="chip" data-filter="Industrial Chemicals"
+            aria-pressed="false">Industrial</button><button class="chip" data-filter="Cleaning Chemicals"
+            aria-pressed="false">Cleaning</button></div>
       </div>
       <div class="product-grid" id="product-grid"></div>
-      <div class="catalogue-bottom"><span id="result-count" role="status" aria-live="polite">15 products</span><span>Need something specific? <button
-            data-quote class="text-link">Let’s talk <i>↗</i></button></span></div>
+      <div class="catalogue-bottom"><span id="result-count" role="status" aria-live="polite">18
+          products</span><span>Need something specific? <button data-quote class="text-link">Let’s talk
+            <i>↗</i></button></span></div>
     </section>
 
     <section class="finder section-pad" id="finder">
@@ -693,7 +725,7 @@
       <!-- Lower-Left Ambient Decorative Artwork with Photorealistic Flask, Leaves and Waves -->
       <div class="about-ambient-decor" aria-hidden="true">
         <div class="ambient-glow-mesh"></div>
-       <!--  <img src="assets/about-flask-decor.jpg" alt="" class="about-flask-img" loading="lazy">-->
+        <!--  <img src="assets/about-flask-decor.jpg" alt="" class="about-flask-img" loading="lazy">-->
         <svg class="ambient-curves-svg" viewBox="0 0 1000 360" fill="none" xmlns="http://www.w3.org/2000/svg">
           <defs>
             <linearGradient id="waveRefGrad1" x1="0%" y1="100%" x2="100%" y2="0%">
@@ -712,13 +744,19 @@
               <feGaussianBlur stdDeviation="6" />
             </filter>
           </defs>
-          <path d="M-20 270 C 220 200, 440 330, 720 230 C 860 180, 940 210, 1020 190" stroke="url(#waveRefGrad1)" stroke-width="42" stroke-linecap="round" opacity="0.4" filter="url(#softWaveBlur)" />
-          <path d="M-40 290 C 200 220, 400 340, 700 245 C 840 200, 930 225, 1040 200" stroke="url(#waveRefGrad2)" stroke-width="3.5" stroke-linecap="round" />
-          <path d="M20 315 C 240 245, 470 365, 770 270 C 890 225, 970 240, 1040 220" stroke="url(#waveRefGrad1)" stroke-width="2" stroke-dasharray="6 8" opacity="0.6" />
+          <path d="M-20 270 C 220 200, 440 330, 720 230 C 860 180, 940 210, 1020 190" stroke="url(#waveRefGrad1)"
+            stroke-width="42" stroke-linecap="round" opacity="0.4" filter="url(#softWaveBlur)" />
+          <path d="M-40 290 C 200 220, 400 340, 700 245 C 840 200, 930 225, 1040 200" stroke="url(#waveRefGrad2)"
+            stroke-width="3.5" stroke-linecap="round" />
+          <path d="M20 315 C 240 245, 470 365, 770 270 C 890 225, 970 240, 1040 220" stroke="url(#waveRefGrad1)"
+            stroke-width="2" stroke-dasharray="6 8" opacity="0.6" />
         </svg>
-        <div class="glass-bubble bubble-large"><span class="bubble-sheen"></span><span class="bubble-highlight"></span></div>
-        <div class="glass-bubble bubble-medium"><span class="bubble-sheen"></span><span class="bubble-highlight"></span></div>
-        <div class="glass-bubble bubble-small"><span class="bubble-sheen"></span><span class="bubble-highlight"></span></div>
+        <div class="glass-bubble bubble-large"><span class="bubble-sheen"></span><span class="bubble-highlight"></span>
+        </div>
+        <div class="glass-bubble bubble-medium"><span class="bubble-sheen"></span><span class="bubble-highlight"></span>
+        </div>
+        <div class="glass-bubble bubble-small"><span class="bubble-sheen"></span><span class="bubble-highlight"></span>
+        </div>
       </div>
 
       <div class="about-container">
@@ -736,13 +774,15 @@
             </h2>
 
             <p class="about-lead">
-              Behind every production line is a person counting on the next delivery, the right material, and a straight answer. That’s where we come in.
+              Behind every production line is a person counting on the next delivery, the right material, and a straight
+              answer. That’s where we come in.
             </p>
 
             <div class="about-divider" aria-hidden="true"></div>
 
             <p class="about-secondary">
-              Green Chemicals is an independent industrial chemical supplier based in Pune. Since 2011, we’ve helped businesses source the materials they need — clearly, reliably, and without the runaround.
+              Green Chemicals is an independent industrial chemical supplier based in Pune. Since 2011, we’ve helped
+              businesses source the materials they need — clearly, reliably, and without the runaround.
             </p>
 
             <div class="about-cta-row">
@@ -768,7 +808,8 @@
             </div>
             <div class="leader-content-row">
               <div class="icon-squircle" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
                   <circle cx="12" cy="7" r="4"></circle>
                 </svg>
@@ -776,7 +817,8 @@
               <div class="leader-info">
                 <h3 id="leader-name-heading" class="leader-name">Mr. Sunil Gaikwad</h3>
                 <span class="leader-designation">Director</span>
-                <p class="leader-desc">Leading industrial chemical supply &amp; strategic sourcing across Maharashtra &amp; Western India.</p>
+                <p class="leader-desc">Leading industrial chemical supply &amp; strategic sourcing across Maharashtra
+                  &amp; Western India.</p>
               </div>
             </div>
           </article>
@@ -789,7 +831,8 @@
                 <span class="verified-check" aria-hidden="true">
                   <svg viewBox="0 0 16 16" width="14" height="14" fill="none">
                     <circle cx="8" cy="8" r="7" fill="#1D6848"></circle>
-                    <polyline points="5 8 7 10.5 11 5.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></polyline>
+                    <polyline points="5 8 7 10.5 11 5.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round"></polyline>
                   </svg>
                 </span>
                 VERIFIED
@@ -800,7 +843,8 @@
             <div class="cert-inner-box">
               <div class="cert-box-row">
                 <div class="icon-squircle" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                     <polyline points="14 2 14 8 20 8"></polyline>
                     <circle cx="12" cy="15" r="2.5"></circle>
@@ -825,8 +869,10 @@
                 <span class="gst-label">GSTIN REGISTRATION</span>
                 <span class="gst-value">27AAKFG2282L1Z1</span>
               </div>
-              <button type="button" class="gst-copy-btn" data-copy="27AAKFG2282L1Z1" data-copy-label="GSTIN" title="Copy GSTIN" aria-label="Copy GSTIN registration number">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <button type="button" class="gst-copy-btn" data-copy="27AAKFG2282L1Z1" data-copy-label="GSTIN"
+                title="Copy GSTIN" aria-label="Copy GSTIN registration number">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
@@ -861,7 +907,9 @@
                 </div>
                 <div class="hotline-actions">
                   <a href="tel:+919881729731" class="command-mini-btn" title="Call primary desk">Call</a>
-                  <a href="https://wa.me/919881729731?text=Hello%20Green%20Chemicals,%20I%20would%20like%20to%20enquire%20about%20your%20industrial%20chemicals." target="_blank" rel="noopener noreferrer" class="command-mini-btn whatsapp-mini" title="WhatsApp primary desk">WhatsApp ↗</a>
+                  <a href="https://wa.me/919881729731?text=Hello%20Green%20Chemicals,%20I%20would%20like%20to%20enquire%20about%20your%20industrial%20chemicals."
+                    target="_blank" rel="noopener noreferrer" class="command-mini-btn whatsapp-mini"
+                    title="WhatsApp primary desk">WhatsApp ↗</a>
                 </div>
               </div>
               <div class="command-hotline-item">
@@ -885,12 +933,14 @@
             <div class="command-body">
               <div class="email-command-box">
                 <div class="email-meta">
-                  <a href="mailto:greenchemicals077@gmail.com" class="email-address-link">greenchemicals077@gmail.com</a>
+                  <a href="mailto:greenchemicals077@gmail.com"
+                    class="email-address-link">greenchemicals077@gmail.com</a>
                   <p class="email-note">Send technical RFQs, specification sheets &amp; purchase orders</p>
                 </div>
                 <div class="email-actions">
                   <a href="mailto:greenchemicals077@gmail.com" class="command-mini-btn">Draft Email ↗</a>
-                  <button type="button" class="command-mini-btn copy-mini" data-copy="greenchemicals077@gmail.com" data-copy-label="Email">Copy</button>
+                  <button type="button" class="command-mini-btn copy-mini" data-copy="greenchemicals077@gmail.com"
+                    data-copy-label="Email">Copy</button>
                 </div>
               </div>
             </div>
@@ -907,14 +957,16 @@
                 <div class="facility-item">
                   <div class="facility-title">
                     <strong>Central Warehouse &amp; Dispatch Dock</strong>
-                    <a href="https://maps.google.com/?q=J-5+Telco+Road+MIDC+Bhosari+Pune+411026" target="_blank" rel="noopener noreferrer" class="facility-map-link">Maps ↗</a>
+                    <a href="https://maps.google.com/?q=J-5+Telco+Road+MIDC+Bhosari+Pune+411026" target="_blank"
+                      rel="noopener noreferrer" class="facility-map-link">Maps ↗</a>
                   </div>
                   <address>J-5, Telco Road, MIDC Bhosari, Pune – 411026</address>
                 </div>
                 <div class="facility-item">
                   <div class="facility-title">
                     <strong>Registered Corporate Office</strong>
-                    <a href="https://maps.google.com/?q=Bhaskar+Plaza+Kasarwadi+Pune+411034" target="_blank" rel="noopener noreferrer" class="facility-map-link">Maps ↗</a>
+                    <a href="https://maps.google.com/?q=Bhaskar+Plaza+Kasarwadi+Pune+411034" target="_blank"
+                      rel="noopener noreferrer" class="facility-map-link">Maps ↗</a>
                   </div>
                   <address>F-502, Bhaskar Plaza, Kasarwadi, Pune – 411034</address>
                 </div>
@@ -928,7 +980,8 @@
         </div>
         <!-- Right Side: Value & Direct Enquiry -->
         <div class="contact-hub-intro">
-          <p class="eyebrow eyebrow-light"><span class="status-dot"></span> 04 · INDUSTRIAL SUPPLY &amp; DIRECT SOURCING</p>
+          <p class="eyebrow eyebrow-light"><span class="status-dot"></span> 04 · INDUSTRIAL SUPPLY &amp; DIRECT SOURCING
+          </p>
           <h2 id="contact-heading">Let’s make<br><em>good chemistry.</em></h2>
 
           <div class="contact-brand-emblem" aria-label="Green Chemicals leaf and g logo">
@@ -950,7 +1003,8 @@
           src="assets/green-chemicals-logo.png" alt="Green Chemicals"></a><span class="footer-line">Industrial
         chemicals. Human connections.</span>
       <div class="footer-links"><a href="#catalogue">Catalogue</a><a href="#about">About</a><a
-          href="#contact">Enquiries</a></div><span class="copyright">© 2026 GREEN CHEMICALS</span><span class="copyright">designed by TESSERA SYNDICATE</span>
+          href="#contact">Enquiries</a></div><span class="copyright">© 2026 GREEN CHEMICALS</span><span
+        class="copyright">designed by TESSERA SYNDICATE</span>
     </div>
     <div class="footer-details">
       <div class="footer-address-column"><span class="footer-label">REGISTERED ADDRESS</span>
@@ -962,15 +1016,18 @@
       <div class="footer-business-column"><span class="footer-label">BUSINESS DETAILS &amp; ACCREDITATION</span>
         <div class="footer-info-group"><b>Director</b><span>Mr. Sunil Gaikwad</span></div>
         <div class="footer-info-group"><b>GSTIN</b><span>27AAKFG2282L1Z1</span></div>
-        <div class="footer-info-group footer-accreditation"><b>Accreditation</b><strong>ISO 9001:2015 Certified (QMS)</strong><span>Cert No. 15043 · Trading of Chemicals</span><button type="button" class="footer-cert-link" data-view-cert>View Certificate ↗</button></div>
+        <div class="footer-info-group footer-accreditation"><b>Accreditation</b><strong>ISO 9001:2015 Certified
+            (QMS)</strong><span>Cert No. 15043 · Trading of Chemicals</span><button type="button"
+            class="footer-cert-link" data-view-cert>View Certificate ↗</button></div>
       </div>
       <div class="footer-contact"><span class="footer-label">QUICK CONTACT</span>
         <div class="footer-contact-list">
-          <p><b>WhatsApp</b><a href="https://wa.me/919881729731" target="_blank" rel="noopener noreferrer">+91 98817 29731 ↗</a></p>
+          <p><b>WhatsApp</b><a href="https://wa.me/919881729731" target="_blank" rel="noopener noreferrer">+91 98817
+              29731 ↗</a></p>
           <p><b>Alternate Phone</b><a href="tel:+919960048820">+91 99600 48820</a></p>
           <p><b>Email</b><a href="mailto:greenchemicals077@gmail.com">greenchemicals077@gmail.com</a></p>
           <a href="#disclaimer" class="footer-cert-link" onclick="openGcDisclaimer(event)">
-                  Website Disclaimer &amp; Data Protection Notice
+            Website Disclaimer &amp; Data Protection Notice
           </a>
         </div>
       </div>
@@ -990,7 +1047,9 @@
         <label>Company name<input name="company" autocomplete="organization" placeholder="Company (optional)"></label>
       </div>
       <div class="form-row">
-        <label><span>Phone Number <span class="required-star" aria-hidden="true">*</span></span><input id="quote-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" required aria-describedby="phone-error"></label>
+        <label><span>Phone Number <span class="required-star" aria-hidden="true">*</span></span><input id="quote-phone"
+            name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" required
+            aria-describedby="phone-error"></label>
         <label>Email Address<input name="email" type="email" autocomplete="email" placeholder="you@company.com"></label>
       </div>
       <p class="field-error" id="phone-error" aria-live="polite"></p>
@@ -999,25 +1058,36 @@
         <option value="">Choose a product (optional)</option>
         <option value="__other__">Other — write your product</option>
       </select>
-      <input name="product_other" id="quote-product-other" placeholder="Enter product name" autocomplete="off" aria-label="Enter product name" hidden disabled>
+      <input name="product_other" id="quote-product-other" placeholder="Enter product name" autocomplete="off"
+        aria-label="Enter product name" hidden disabled>
       <div class="form-row">
         <label>Required quantity<input name="quantity" placeholder="e.g. 500 kg"></label>
         <label>Packaging<input name="packaging" placeholder="e.g. HDPE drum"></label>
       </div>
       <label>Delivery location<input name="location" autocomplete="address-level2" placeholder="City, state"></label>
-      <label>Enquiry message<textarea name="message" rows="3" placeholder="Tell us a little about what you need (optional)"></textarea></label>
+      <label>Enquiry message<textarea name="message" rows="3"
+          placeholder="Tell us a little about what you need (optional)"></textarea></label>
       <button class="button button-dark submit-button" type="submit">Show send options <span>→</span></button>
-      <p class="form-note">Only your phone number is required. Your details stay in this form until you choose how to send them.</p>
+      <p class="form-note">Only your phone number is required. Your details stay in this form until you choose how to
+        send them.</p>
     </form>
     <section class="quote-ready" id="quote-ready" aria-live="polite" hidden>
-      <div class="quote-ready-heading"><span class="quote-ready-mark" aria-hidden="true">↗</span><div><h3 tabindex="-1">Your enquiry is prepared</h3><p>Review your message, then choose how to send it.</p></div></div>
+      <div class="quote-ready-heading"><span class="quote-ready-mark" aria-hidden="true">↗</span>
+        <div>
+          <h3 tabindex="-1">Your enquiry is prepared</h3>
+          <p>Review your message, then choose how to send it.</p>
+        </div>
+      </div>
       <textarea readonly id="enquiry-output" aria-label="Prepared enquiry message"></textarea>
       <div class="quote-send-options">
-        <a class="copy-whatsapp" id="send-whatsapp" hidden target="_blank" rel="noopener noreferrer">Send via WhatsApp ↗</a>
+        <a class="copy-whatsapp" id="send-whatsapp" hidden target="_blank" rel="noopener noreferrer">Send via WhatsApp
+          ↗</a>
         <a class="send-email" id="send-email">Send via Email ↗</a>
       </div>
-      <p class="delivery-note">WhatsApp opens a chat with Green Chemicals and your message filled in. Email opens a draft to greenchemicals077@gmail.com. Review and press Send in the app to deliver.</p>
-      <div class="quote-ready-actions"><button class="quote-edit" type="button" data-quote-edit>Edit enquiry</button><button class="copy-enquiry" id="copy-enquiry" type="button">Copy message</button></div>
+      <p class="delivery-note">WhatsApp opens a chat with Green Chemicals and your message filled in. Email opens a
+        draft to greenchemicals077@gmail.com. Review and press Send in the app to deliver.</p>
+      <div class="quote-ready-actions"><button class="quote-edit" type="button" data-quote-edit>Edit
+          enquiry</button><button class="copy-enquiry" id="copy-enquiry" type="button">Copy message</button></div>
       <span class="copy-confirm" aria-live="polite"></span>
       <p class="quote-delivery-error" role="alert" hidden></p>
     </section>
@@ -1031,7 +1101,8 @@
 
   <!-- ISO 9001:2015 Certificate Modal -->
   <dialog class="cert-dialog glass" id="iso-dialog" aria-labelledby="cert-dialog-title">
-    <button type="button" class="dialog-close cert-close" aria-label="Close certificate modal" data-close-cert>×</button>
+    <button type="button" class="dialog-close cert-close" aria-label="Close certificate modal"
+      data-close-cert>×</button>
     <div class="cert-dialog-head">
       <div>
         <p class="eyebrow"><span>QUALITY MANAGEMENT SYSTEM</span></p>
@@ -1039,9 +1110,11 @@
         <p>Certificate No. 15043 · Issued to GREEN CHEMICALS for Trading of Chemicals</p>
       </div>
     </div>
-    <img class="cert-preview-img" src="assets/iso-9001-certificate.png" alt="Green Chemicals ISO 9001:2015 Certificate of Registration">
+    <img class="cert-preview-img" src="assets/iso-9001-certificate.png"
+      alt="Green Chemicals ISO 9001:2015 Certificate of Registration">
     <div class="cert-dialog-actions">
-      <a class="button button-dark" href="assets/iso-9001-certificate.pdf" target="_blank" download="Green-Chemicals-ISO-9001-Certificate.pdf">Download Certificate PDF ↗</a>
+      <a class="button button-dark" href="assets/iso-9001-certificate.pdf" target="_blank"
+        download="Green-Chemicals-ISO-9001-Certificate.pdf">Download Certificate PDF ↗</a>
       <button class="button button-glass cert-close" type="button" data-close-cert>Close</button>
     </div>
   </dialog>
@@ -1056,35 +1129,55 @@
       </div>
 
       <div class="gc-modal-body">
-        <p><strong>Effective Date:</strong> November 13, 2026 &nbsp;|&nbsp; <strong>Website:</strong> https://www.greenchemicals.in/</p>
+        <p><strong>Effective Date:</strong> November 13, 2026 &nbsp;|&nbsp; <strong>Website:</strong>
+          https://www.greenchemicals.in/</p>
 
         <h3>1. General Information &amp; Accuracy</h3>
-        <p>The information provided by <strong>Green Chemicals</strong> ("we," "us," or "our") on <strong>greenchemicals.in</strong> is for general informational and commercial inquiry purposes only. As an independent industrial chemical supplier based in Pune since 2011, we strive to keep product descriptions, chemical specifications, and Safety Data Sheets (SDS) accurate and up to date, though we make no express or implied warranties regarding completeness or reliability.</p>
+        <p>The information provided by <strong>Green Chemicals</strong> ("we," "us," or "our") on
+          <strong>greenchemicals.in</strong> is for general informational and commercial inquiry purposes only. As an
+          independent industrial chemical supplier based in Pune since 2011, we strive to keep product descriptions,
+          chemical specifications, and Safety Data Sheets (SDS) accurate and up to date, though we make no express or
+          implied warranties regarding completeness or reliability.</p>
 
         <h3>2. Industrial Chemical Handling &amp; Professional Advice</h3>
-        <p>Content on this site does not constitute technical, safety, or regulatory engineering advice. Buyers and end-users are solely responsible for:</p>
+        <p>Content on this site does not constitute technical, safety, or regulatory engineering advice. Buyers and
+          end-users are solely responsible for:</p>
         <ul>
-          <li>Conducting independent laboratory testing and verifying suitability prior to bulk procurement or industrial application.</li>
-          <li>Complying with local, state, and central statutory norms governing storage, transport, and disposal of chemicals.</li>
-          <li>Referring to official Certificates of Analysis (COA) and Safety Data Sheets (SDS) issued upon physical dispatch from our Central Warehouse.</li>
+          <li>Conducting independent laboratory testing and verifying suitability prior to bulk procurement or
+            industrial application.</li>
+          <li>Complying with local, state, and central statutory norms governing storage, transport, and disposal of
+            chemicals.</li>
+          <li>Referring to official Certificates of Analysis (COA) and Safety Data Sheets (SDS) issued upon physical
+            dispatch from our Central Warehouse.</li>
         </ul>
 
         <h3>3. External Links &amp; Intellectual Property</h3>
-        <p>Third-party links (such as ISO certification portals or logistics partners) are not monitored or endorsed by us. All brand assets, including the <strong>greenchemicals.in</strong> logo, domain, text, and graphics, are the proprietary property of <strong>Green Chemicals</strong>.</p>
+        <p>Third-party links (such as ISO certification portals or logistics partners) are not monitored or endorsed by
+          us. All brand assets, including the <strong>greenchemicals.in</strong> logo, domain, text, and graphics, are
+          the proprietary property of <strong>Green Chemicals</strong>.</p>
 
         <h3>4. Data Protection &amp; Privacy Compliance (DPDP Act, 2023)</h3>
-        <p>In accordance with India's <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, <strong>Green Chemicals</strong> acts as the <strong>Data Fiduciary</strong> for personal data shared through this website:</p>
+        <p>In accordance with India's <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>,
+          <strong>Green Chemicals</strong> acts as the <strong>Data Fiduciary</strong> for personal data shared through
+          this website:</p>
         <ul>
-          <li><strong>Information Collected:</strong> Name, company name, designation, email, phone number, GSTIN, and billing/shipping addresses submitted via inquiries or orders.</li>
-          <li><strong>Purpose &amp; Consent:</strong> Processed strictly with your consent to respond to inquiries, issue quotations, fulfill orders, generate GST invoices, and manage dispatch logistics.</li>
-          <li><strong>Security &amp; Sharing:</strong> Protected via reasonable technical and organizational safeguards. We never sell your data; it is shared only with authorized logistics partners or statutory authorities where required by law.</li>
-          <li><strong>Your Rights:</strong> As a Data Principal, you may request access, correction, erasure (subject to statutory retention rules), or withdraw consent at any time.</li>
+          <li><strong>Information Collected:</strong> Name, company name, designation, email, phone number, GSTIN, and
+            billing/shipping addresses submitted via inquiries or orders.</li>
+          <li><strong>Purpose &amp; Consent:</strong> Processed strictly with your consent to respond to inquiries,
+            issue quotations, fulfill orders, generate GST invoices, and manage dispatch logistics.</li>
+          <li><strong>Security &amp; Sharing:</strong> Protected via reasonable technical and organizational safeguards.
+            We never sell your data; it is shared only with authorized logistics partners or statutory authorities where
+            required by law.</li>
+          <li><strong>Your Rights:</strong> As a Data Principal, you may request access, correction, erasure (subject to
+            statutory retention rules), or withdraw consent at any time.</li>
         </ul>
 
         <h3>5. Governing Law &amp; Contact Details</h3>
-        <p>Governed by the laws of India with exclusive jurisdiction in the competent courts of <strong>Pune, Maharashtra</strong>.</p>
+        <p>Governed by the laws of India with exclusive jurisdiction in the competent courts of <strong>Pune,
+            Maharashtra</strong>.</p>
         <ul>
-          <li><strong>Entity &amp; Representative:</strong> Green Chemicals (GSTIN: 27AAKFG2282L1Z1) &mdash; Mr. Sunil Gaikwad (Director)</li>
+          <li><strong>Entity &amp; Representative:</strong> Green Chemicals (GSTIN: 27AAKFG2282L1Z1) &mdash; Mr. Sunil
+            Gaikwad (Director)</li>
           <li><strong>Registered Corporate Office:</strong> F-502, Bhaskar Plaza, Kasarwadi, Pune &ndash; 411034</li>
           <li><strong>Central Warehouse:</strong> J-5, Telco Road, MIDC Bhosari, Pune &ndash; 411026</li>
           <li><strong>Contact:</strong> greenchemicals077@gmail.com | +91 98817 29731 / +91 99600 48820</li>

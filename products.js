@@ -332,5 +332,208 @@ window.GREEN_CHEMICALS_PRODUCTS = [
       'Other Names': 'Used Sulfuric Acid; Recovered Sulfuric Acid',
       'Density': 'Confirm the correct value and unit from the supplier COA'
     }
+  },
+
+  {
+    id: 'boron-nitride-99',
+    slug: 'boron-nitride-powder-99',
+    name: 'Boron Nitride Powder 99%',
+    cardName: 'Boron Nitride Powder 99%',
+    alias: 'Hexagonal · >99.3% purity',
+    category: 'Specialty Chemicals / Industrial Chemicals',
+    hue: 142,
+
+    grade: '',
+    cas: '',
+    formula: '',
+    status: 'To be confirmed',
+    warehouse: '',
+    verification: 'Supplier Specifications · Confirm solubility & MOQ',
+
+    identifierItems: [
+      ['Purity', '>99.3%'],
+      ['Crystal Form', 'Hexagonal'],
+      ['Melting Point', '3000°C']
+    ],
+
+    description: 'Boron Nitride Powder 99% is a white hexagonal boron nitride specialty industrial material with >99.3% purity, 1 Micron and 5 Micron average particle size options, 19 m²/g specific surface area, and 160–200 W/mK thermal conductivity. Verified properties include 2.3 g/cc bulk density, 3000°C melting point, Knoop 100gms–400gms hardness, and modulus of rupture of 50. Supplied in 1 kg, 5 kg, and 10 kg polyethylene containers. Water solubility is listed as Yes and requires supplier confirmation.',
+
+    moq: '',
+    moqDisplay: 'To be confirmed',
+    packaging: ['1 kg, 5 kg, 10 kg polyethylene container'],
+    packagingSummary: '1 kg, 5 kg, 10 kg polyethylene container',
+    purity: '>99.3%',
+    dispatch: 'To be confirmed',
+    integrity: 'Specifications per supplied 99% data sheet. Confirm water solubility, minimum order quantity, dispatch lead time, and batch COA/SDS with the supplier.',
+
+    highlights: [
+      ['>99.3%', 'Purity'],
+      ['1 & 5 Micron', 'Avg. particle size'],
+      ['160–200 W/mK', 'Thermal conductivity'],
+      ['Hexagonal', 'Crystal form']
+    ],
+
+    specRows: [
+      ['Product name', 'Boron Nitride Powder 99%'],
+      ['Purity', '>99.3%'],
+      ['Average Particle Size', '1 Micron, 5 Micron'],
+      ['Specific Surface Area', '19 m²/g'],
+      ['Thermal Conductivity', '160–200 W/mK'],
+      ['Bulk Density', '2.3 g/cc'],
+      ['Crystal Form', 'Hexagonal'],
+      ['Hardness', 'Knoop 100gms–400gms'],
+      ['Colour', 'White'],
+      ['Melting Point', '3000°C'],
+      ['Modulus of Rupture', '50'],
+      ['Solubility in Water', 'Yes – requires supplier confirmation'],
+      ['Packaging', '1 kg, 5 kg, 10 kg polyethylene container']
+    ],
+
+    safety: 'Safety Data Sheet (SDS) and handling precautions are not included in the supplied specification sheet. Please request the official SDS and confirm water solubility handling guidance from Green Chemicals prior to use.',
+    safetyFooterNote: 'Request the official SDS and confirm applicable site handling procedures with Green Chemicals.',
+    ppe: [],
+    applications: [],
+    applicationsEmptyNote: 'No specific application claims are listed in the supplied 99% specification sheet. Contact Green Chemicals to confirm suitability for your process.',
+    related: ['boron-nitride-powder-95', 'boron-nitride-coating-paste', 'white-boron-nitride'],
+
+    image: 'assets/boron-nitride-99.webp',
+    alt: 'Boron Nitride Powder 99% supplied by Green Chemicals',
+    physical: 'Powder'
+  },
+
+  {
+    id: 'boron-nitride-95',
+    slug: 'boron-nitride-powder-95',
+    name: 'Boron Nitride Powder 95%',
+    cardName: 'Boron Nitride Powder 95%',
+    alias: 'Standard grade · >95% purity',
+    category: 'Specialty Chemicals / Industrial Chemicals',
+    hue: 132,
+
+    grade: 'Standard',
+    cas: '',
+    formula: '',
+    status: 'To be confirmed',
+    warehouse: '',
+    verification: 'Supplier Specifications · Confirm MOQ & stock',
+
+    identifierItems: [
+      ['Grade', 'Standard'],
+      ['Purity', '>95%'],
+      ['Structure', 'Hexagonal']
+    ],
+
+    description: 'Boron Nitride Powder 95% is a standard-grade white hexagonal boron nitride powder offering >95% purity, 5 microns mean particle size, 12 m²/gm specific surface area, and 160–200 W/mK thermal conductivity. It has a bulk density of 1.03 g/cc, is non-flammable, and is supplied in 1 kg, 5 kg, and 10 kg polyethylene packaging.',
+
+    moq: '',
+    moqDisplay: 'To be confirmed',
+    packaging: ['1 kg, 5 kg, 10 kg polyethylene'],
+    packagingSummary: '1 kg, 5 kg, 10 kg polyethylene',
+    purity: '>95%',
+    dispatch: 'To be confirmed',
+    integrity: 'Specifications per supplied 95% standard-grade technical specifications (distinct from the 99% grade). Confirm MOQ, dispatch lead time, and batch COA/SDS with the supplier.',
+
+    highlights: [
+      ['>95%', 'Purity'],
+      ['5 microns', 'Mean particle size'],
+      ['160–200 W/mK', 'Thermal conductivity'],
+      ['Non-flammable', 'Flash point']
+    ],
+
+    specRows: [
+      ['Product name', 'Boron Nitride Powder 95%'],
+      ['Purity', '>95%'],
+      ['Colour', 'White'],
+      ['Structure', 'Hexagonal'],
+      ['Bulk Density', '1.03 g/cc'],
+      ['Specific Surface Area', '12 m²/gm'],
+      ['Grade', 'Standard'],
+      ['Thermal Conductivity', '160–200 W/mK'],
+      ['Flash Point', 'Non-flammable'],
+      ['Mean Particle Size', '5 microns'],
+      ['Packaging', '1 kg, 5 kg, 10 kg polyethylene']
+    ],
+
+    safety: 'Supplier-listed Flash Point: Non-flammable. A full Safety Data Sheet (SDS) was not supplied with the technical specification; request the official SDS and handling guidelines from Green Chemicals prior to use.',
+    safetyFooterNote: 'Request the official SDS and confirm applicable site handling procedures with Green Chemicals.',
+    ppe: [],
+    applications: [],
+    applicationsEmptyNote: 'No specific application claims are listed in the supplied 95% specification document. Contact Green Chemicals to confirm suitability for your process.',
+    related: ['boron-nitride-powder-99', 'boron-nitride-coating-paste', 'white-boron-nitride'],
+
+    image: 'assets/boron-nitride-95.webp',
+    alt: 'Boron Nitride Powder 95% supplied by Green Chemicals',
+    physical: 'Powder'
+  },
+
+  {
+    id: 'boron-nitride-paste',
+    slug: 'boron-nitride-coating-paste',
+    name: 'Boron Nitride Coating Paste',
+    cardName: 'Boron Nitride Coating Paste',
+    alias: 'Water-based h-BN coating',
+    category: 'Specialty Chemicals / Industrial Coatings',
+    hue: 118,
+
+    grade: '',
+    cas: '',
+    formula: '',
+    status: 'To be confirmed',
+    warehouse: '',
+    verification: 'COA Supplied · Confirm suspension wording & MOQ',
+
+    identifierItems: [
+      ['Solid Content', '<30%'],
+      ['Solvent', 'Water (confirm note)'],
+      ['Binder', 'Inorganic']
+    ],
+
+    description: 'Boron Nitride Coating Paste is a water-based hexagonal boron nitride coating made from ultra-pure Boron Nitride particles (COA notes Boronox made with 95% pure Boron Nitride powder). Used as a coating lubricant, release agent, and protective coating, the suspension forms a smooth layer with strong adhesion, resists chemical attack, and is not wetted by liquid metals such as aluminium, zinc, and copper. Note: the supplied COA specifies Water as the solvent while also containing the wording "No water suspension" — confirm this specification with the supplier.',
+
+    moq: '',
+    moqDisplay: 'To be confirmed',
+    packaging: [],
+    packagingSummary: 'To be confirmed',
+    purity: '<30% solid content (95% pure BN base per COA)',
+    dispatch: 'To be confirmed',
+    integrity: 'Specifications per supplied Certificate of Analysis (COA). Important clarification: the COA identifies Water as the solvent while also stating "No water suspension" — confirm this with the supplier along with packaging and MOQ before ordering.',
+
+    highlights: [
+      ['<30%', 'Solid content'],
+      ['Water*', 'Solvent (confirm note)'],
+      ['1400°C / 900°C', 'Vac / Air temp'],
+      ['COA PDF', 'Document available']
+    ],
+
+    specRows: [
+      ['Product name', 'Boron Nitride Coating Paste'],
+      ['Colour', 'Ivory White'],
+      ['Solid Content', '<30%'],
+      ['Solvent', 'Water'],
+      ['pH', 'Mildly alkaline'],
+      ['Binder', 'Inorganic'],
+      ['Density', '1.2–1.3 gm/cm³'],
+      ['Application Temperature', '1400°C vacuum / 900°C air'],
+      ['Base Material (COA Note)', 'Boronox made with 95% pure Boron Nitride powder'],
+      ['Supplier Clarification', 'COA lists Solvent as "Water" but also includes "No water suspension" — confirm with supplier']
+    ],
+
+    coaPdf: 'assets/boron-nitride-paste-coa.pdf',
+    coaDownloadName: 'Green-Chemicals-Boron-Nitride-Coating-Paste-COA.pdf',
+
+    safety: 'A separate Safety Data Sheet (SDS) was not supplied with the Certificate of Analysis. Per the supplied COA, individual parameters of production may vary and buyers should test products before use. Confirm the solvent/suspension specification and request the official SDS from Green Chemicals prior to application.',
+    safetyFooterNote: 'Test product prior to production use and request the official SDS from Green Chemicals.',
+    ppe: [],
+    applications: [
+      'Release agent',
+      'Lubrication',
+      'Protective coating formation'
+    ],
+    applicationsLead: 'Documented uses from the supplied Certificate of Analysis (non-wetting by liquid metals such as aluminium, zinc, and copper; resistant to chemical attack).',
+    related: ['boron-nitride-powder-99', 'boron-nitride-powder-95', 'white-boron-nitride'],
+
+    image: 'assets/boron-nitride-paste.webp',
+    alt: 'Boron Nitride Coating Paste supplied by Green Chemicals',
+    physical: 'Paste'
   }
 ];

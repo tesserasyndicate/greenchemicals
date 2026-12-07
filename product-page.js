@@ -7,15 +7,18 @@ function setText(id, value) {
   const el = document.getElementById(id);
   if (el) el.textContent = value || 'Available on request';
 }
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+}
 function addRows(target, entries) {
-  target.innerHTML = entries.map(([label, value]) => `<div class="spec-row"><span>${label}</span><strong>${value}</strong></div>`).join('');
+  target.innerHTML = entries.map(([label, value]) => `<div class="spec-row"><span>${escapeHtml(label)}</span><strong>${escapeHtml(value)}</strong></div>`).join('');
 }
 
 if (!product) {
   productPageMain.innerHTML = '<div class="product-missing glass"><p class="eyebrow">PRODUCT NOT FOUND</p><h1>Let’s find the right chemical.</h1><p>That product is not in the current catalogue.</p><a class="button button-dark" href="index.html#catalogue">Return to the catalogue </a></div>';
 } else {
   document.title = `Green Chemicals — ${product.name}`;
-  const pageDescription = `${product.name} from Green Chemicals. Review grade, CAS, formula, supply options and request a quotation.`;
+  const pageDescription = `${product.name} from Green Chemicals. Review specifications, supply details and request a quotation.`;
   const descriptionMeta = document.querySelector('meta[name="description"]');
   if (descriptionMeta) descriptionMeta.content = pageDescription;
   const ogTitle = document.querySelector('meta[property="og:title"]');
@@ -29,16 +32,28 @@ if (!product) {
   setText('product-grade', product.grade);
   setText('product-cas', product.cas);
   setText('product-formula', product.formula);
+  const identifiersEl = document.querySelector('.product-identifiers');
+  if (identifiersEl && Array.isArray(product.identifierItems) && product.identifierItems.length) {
+    identifiersEl.innerHTML = product.identifierItems
+      .map(([label, value]) => `<span><b>${escapeHtml(label)}</b><span>${escapeHtml(value)}</span></span>`)
+      .join('<i></i>');
+  }
   setText('product-status-text', product.status);
-  setText('product-warehouse', product.warehouse);
+  const warehouseEl = document.getElementById('product-warehouse');
+  if (warehouseEl) {
+    if (product.warehouse === '') {
+      warehouseEl.hidden = true;
+    } else {
+      setText('product-warehouse', product.warehouse);
+    }
+  }
   setText('product-description', product.description);
-  setText('product-moq', product.moq);
-  setText('product-purity', product.purity);
-  setText('product-dispatch', product.dispatch);
+  setText('product-moq', product.moqDisplay || product.moq || 'To be confirmed');
+  setText('product-purity', product.purity || 'To be confirmed');
+  setText('product-dispatch', product.dispatch || 'To be confirmed');
   setText('product-integrity', product.integrity);
   setText('visual-category', product.category.toUpperCase());
   setText('visual-caption-name', product.cardName);
-  document.querySelectorAll('[data-quote-product]').forEach(button => { button.dataset.productName = product.name; });
 
   const image = document.getElementById('product-image');
   function renderChemicalArtwork() {
@@ -72,23 +87,56 @@ if (!product) {
     badges.append(verification);
   }
 
-  const highlights = [];
-  if (product.purity && product.purity !== 'Available on request') highlights.push([product.purity.split(' · ')[0], 'Purity assay']);
-  if (product.integrity.includes('Certificate of Analysis (COA)')) highlights.push(['COA', 'Technical values verified']);
-  if (product.dispatch) highlights.push(['Same-day', 'Dispatch available']);
-  if (product.warehouse) highlights.push(['Bhosari', 'Warehouse']);
-  document.getElementById('product-highlights').innerHTML = highlights.slice(0, 4).map(([title, label]) => `<div class="highlight"><span class="highlight-icon">✓</span><span><b>${title}</b><small>${label}</small></span></div>`).join('');
+  const highlights = Array.isArray(product.highlights) ? product.highlights : [];
+  if (!highlights.length) {
+    if (product.purity && product.purity !== 'Available on request') highlights.push([product.purity.split(' · ')[0], 'Purity assay']);
+    if (product.integrity.includes('Certificate of Analysis (COA)')) highlights.push(['COA', 'Technical values verified']);
+    if (product.dispatch) highlights.push(['Same-day', 'Dispatch available']);
+    if (product.warehouse) highlights.push(['Bhosari', 'Warehouse']);
+  }
+  document.getElementById('product-highlights').innerHTML = highlights.slice(0, 4).map(([title, label]) => `<div class="highlight"><span class="highlight-icon">✓</span><span><b>${escapeHtml(title)}</b><small>${escapeHtml(label)}</small></span></div>`).join('');
   document.getElementById('product-highlights-mobile').innerHTML = document.getElementById('product-highlights').innerHTML;
 
-  document.getElementById('product-packaging-summary').textContent = product.packaging.slice(0, 2).join(' / ') || 'Available on request';
-  addRows(document.getElementById('spec-table'), [
-    ['Product trade name', product.name], ['Grade', product.grade], ['CAS registry number', product.cas], ['Molecular formula', product.formula],
-    ['Purity assay', product.purity], ['Minimum order quantity', product.moq], ['Status', product.status],
-    ...(product.verification ? [['Verification', product.verification]] : [])
-  ]);
+  document.getElementById('product-packaging-summary').textContent = product.packagingSummary || product.packaging.slice(0, 2).join(' / ') || 'To be confirmed';
+  addRows(
+    document.getElementById('spec-table'),
+    Array.isArray(product.specRows) && product.specRows.length
+      ? product.specRows
+      : [
+          ['Product trade name', product.name], ['Grade', product.grade], ['CAS registry number', product.cas], ['Molecular formula', product.formula],
+          ['Purity assay', product.purity], ['Minimum order quantity', product.moq], ['Status', product.status],
+          ...(product.verification ? [['Verification', product.verification]] : [])
+        ]
+  );
 
-  document.getElementById('product-applications').innerHTML = product.applications.map((application, index) => `<span class="application-tag"><i>${String(index + 1).padStart(2, '0')}</i>${application}</span>`).join('');
+  const applicationsLead = document.querySelector('#applications .detail-lead');
+  const applicationsContainer = document.getElementById('product-applications');
+  if (product.applications.length) {
+    if (applicationsLead && product.applicationsLead) applicationsLead.textContent = product.applicationsLead;
+    applicationsContainer.innerHTML = product.applications.map((application, index) => `<span class="application-tag"><i>${String(index + 1).padStart(2, '0')}</i>${escapeHtml(application)}</span>`).join('');
+  } else {
+    if (applicationsLead) applicationsLead.textContent = 'Application details for this grade are confirmed directly on enquiry.';
+    applicationsContainer.innerHTML = `<p class="application-empty-note">${escapeHtml(product.applicationsEmptyNote || 'Contact Green Chemicals to confirm application suitability for your process.')}</p>`;
+  }
+
+  if (product.coaPdf) {
+    const documentList = document.querySelector('#documents .document-list');
+    if (documentList) {
+      const downloadName = product.coaDownloadName || `${product.slug}-coa.pdf`;
+      documentList.innerHTML = `
+        <div><span class="document-icon">▤</span><span><b>Technical Data Sheet</b><small>TDS · Available on request</small></span><button data-quote data-quote-product>Request ↗</button></div>
+        <div><span class="document-icon">▤</span><span><b>Safety Data Sheet</b><small>SDS · Available on request</small></span><button data-quote data-quote-product>Request ↗</button></div>
+        <div class="document-row-available"><span class="document-icon">▤</span><span><b>Certificate of Analysis</b><small>COA · Supplied PDF document</small></span><span class="document-actions"><a class="doc-action-link" href="${escapeHtml(product.coaPdf)}" target="_blank" rel="noopener noreferrer">View COA ↗</a><a class="doc-action-link doc-action-download" href="${escapeHtml(product.coaPdf)}" download="${escapeHtml(downloadName)}">Download COA ↓</a></span></div>
+      `;
+    }
+  }
+  document.querySelectorAll('[data-quote-product]').forEach(button => { button.dataset.productName = product.name; });
+
   setText('product-safety', product.safety);
+  if (product.safetyFooterNote) {
+    const safetySmall = document.querySelector('#safety .safety-content > small');
+    if (safetySmall) safetySmall.textContent = product.safetyFooterNote;
+  }
   if (product.ppe.length) {
     document.getElementById('product-ppe').innerHTML = `<b>Personal protective equipment</b>${product.ppe.map(item => `<span>✓ ${item}</span>`).join('')}`;
   } else {

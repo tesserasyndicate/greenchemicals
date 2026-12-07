@@ -6,3 +6,10 @@
 
 /* Related product cards use the matching catalogue photography. */
 .related-art:before,.related-art:after,.related-art>i{display:none}.related-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.related-art>small{z-index:1;background:rgba(255,255,255,.88);backdrop-filter:blur(8px)}
+.document-row-available{flex-wrap:wrap}
+.document-actions{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+.doc-action-link{display:inline-flex;align-items:center;gap:4px;padding:6px 10px;border-radius:7px;border:1px solid rgba(57,105,67,.18);background:rgba(242,247,236,.9);color:#2d6340;font-size:9px;font-weight:700;text-decoration:none;transition:background .2s,border-color .2s}
+.doc-action-link:hover{background:#dfeed4;border-color:rgba(57,105,67,.35)}
+.doc-action-download{background:#123b31;border-color:#123b31;color:#f5f7ec}
+.doc-action-download:hover{background:#194d3e;border-color:#194d3e}
+.application-empty-note{margin:0;padding:11px 12px;border-radius:9px;border:1px solid rgba(80,124,83,.14);background:rgba(242,247,236,.72);color:#4f6659;font-size:10px;line-height:1.55}
